@@ -2,7 +2,7 @@
 
 ## Ctrax extensions
 
-  * To see (almost) all of the changes to Ctrax 0.3.1 to implement the Ctrax extensions, check out a16a690b12caded97d0b0232d6ee6b460bc93b2b.
+  * To see (almost) all of the changes to Ctrax 0.3.1 to implement the Ctrax extensions, check out [a16a690](../commit/a16a690b12caded97d0b0232d6ee6b460bc93b2b).
   * The on/off detector (see [paper](http://www.nature.com/articles/srep10432)) learns the on/off state for each frame during tracking, and adds the info to the Ctrax MAT-file in field `YL_on_changes`.  The format is best explained in an example:
 
     ```
