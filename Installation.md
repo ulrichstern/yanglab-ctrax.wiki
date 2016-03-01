@@ -12,6 +12,7 @@ _yanglab-ctrax_ refers to "Ctrax that includes the Yang Lab extensions" here.  T
     * [OpenCV](http://opencv.org)
       * On Windows, I usually just copy cv2.pyd (included in the OpenCV Windows package) to C:\Python27\Lib\site-packages\, kudos to [this blog post](http://opencvpython.blogspot.com/2012/05/install-opencv-in-windows-for-python.html).
   * After the step to extract Ctrax-0.3.1.tar.gz, execute the following commands to get our extensions into the Ctrax source (i.e., patch the source)
+
     ```
     cd ctrax-0.3.1
     svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/ctrax-0.3.1/Ctrax --force
@@ -19,7 +20,7 @@ _yanglab-ctrax_ refers to "Ctrax that includes the Yang Lab extensions" here.  T
     ```
 and continue the build instructions.
 
-    * We have some [notes](http://yanglab.pbworks.com/Building-Ctrax) on our "experiences" building Ctrax on our lab's Wiki.  The notes are mainly about Windows since we do all our tracking on several Windows 7 machines.
+  * We have some [notes](http://yanglab.pbworks.com/Building-Ctrax) on our "experiences" building Ctrax on our lab's Wiki.  The notes are mainly about Windows since we do all our tracking on several Windows 7 machines.
 * After you successfully built Ctrax, you should see the following in the stdout/stderr window when you start it:
 
     ```
@@ -28,7 +29,7 @@ and continue the build instructions.
     ...
     ```
 
-    * On Windows, I usually copy Ctrax.bat (from the [run-ctrax](https://code.google.com/p/yanglab-ctrax/source/browse/#svn%2Ftrunk%2Frun-ctrax) directory, see next section) into C:\Python27\Scripts and can then call the self-built Ctrax with `Ctrax.bat`.
+  * On Windows, I usually copy Ctrax.bat (from the [run-ctrax](https://code.google.com/p/yanglab-ctrax/source/browse/#svn%2Ftrunk%2Frun-ctrax) directory, see next section) into C:\Python27\Scripts and can then call the self-built Ctrax with `Ctrax.bat`.
 
 
 ## Installing the script to _run_ yanglab-ctrax
@@ -62,6 +63,7 @@ and setting its value to the path of your run-ctrax directory (e.g., "C:/SSD/tra
 The goodies are currently only some scripts to automate Avidemux video conversions.  I [posted](https://groups.google.com/d/msg/ctrax/ZdFBLfGYdTw/rWPVJFCXs20J) some of the scripts on the Ctrax Google Group.  Note the the scripts required Avidemux [2.5.6](http://sourceforge.net/projects/avidemux/files/avidemux/2.5.6/) last time I checked.
 
 The goodies can be installed in a directory of your choice using
+
 ```
 svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/goodies
 ```
