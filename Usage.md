@@ -13,7 +13,7 @@ svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/sample-video
 * **Track**
   * In your run-ctrax directory, execute
 
-    ```
+    ```Shell
 python runCtrax.py   # "python -u" can be required on Windows
 ```
 (I usually create a shortcut for runCtrax.py and then use the shortcut.)  The "movie subdirectory" runCtrax.py asks for is `run-ctrax/sample-video` in this case.
