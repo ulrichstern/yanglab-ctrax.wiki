@@ -29,7 +29,7 @@ and continue the build instructions.
 ...
 ```
 
-  * On Windows, I usually copy Ctrax.bat (from the [run-ctrax](https://code.google.com/p/yanglab-ctrax/source/browse/#svn%2Ftrunk%2Frun-ctrax) directory, see next section) into C:\Python27\Scripts and can then call the self-built Ctrax with `Ctrax.bat`.
+  * On Windows, I usually copy Ctrax.bat (from the [run-ctrax](../tree/master/run-ctrax) directory, see next section) into C:\Python27\Scripts and can then call the self-built Ctrax with `Ctrax.bat`.
 
 
 ## Installing the script to _run_ yanglab-ctrax
