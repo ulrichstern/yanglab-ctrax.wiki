@@ -13,21 +13,21 @@ _yanglab-ctrax_ refers to "Ctrax that includes the Yang Lab extensions" here.  T
       * On Windows, I usually just copy cv2.pyd (included in the OpenCV Windows package) to C:\Python27\Lib\site-packages\, kudos to [this blog post](http://opencvpython.blogspot.com/2012/05/install-opencv-in-windows-for-python.html).
   * After the step to extract Ctrax-0.3.1.tar.gz, execute the following commands to get our extensions into the Ctrax source (i.e., patch the source)
 
-    ```
-    cd ctrax-0.3.1
-    svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/ctrax-0.3.1/Ctrax --force
-    svn revert --depth=infinity Ctrax
-    ```
+    ```Shell
+cd ctrax-0.3.1
+svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/ctrax-0.3.1/Ctrax --force
+svn revert --depth=infinity Ctrax
+```
 and continue the build instructions.
 
   * We have some [notes](http://yanglab.pbworks.com/Building-Ctrax) on our "experiences" building Ctrax on our lab's Wiki.  The notes are mainly about Windows since we do all our tracking on several Windows 7 machines.
 * After you successfully built Ctrax, you should see the following in the stdout/stderr window when you start it:
 
     ```
-    ******** Ctrax Warning and Error Messages ********
-    >>> Yang Lab version <<<
-    ...
-    ```
+******** Ctrax Warning and Error Messages ********
+>>> Yang Lab version <<<
+...
+```
 
   * On Windows, I usually copy Ctrax.bat (from the [run-ctrax](https://code.google.com/p/yanglab-ctrax/source/browse/#svn%2Ftrunk%2Frun-ctrax) directory, see next section) into C:\Python27\Scripts and can then call the self-built Ctrax with `Ctrax.bat`.
 
@@ -37,11 +37,12 @@ and continue the build instructions.
 We run tracking exclusively from the command line via a script -- **runCtrax.py** -- that runs several Ctrax processes in parallel.  (But we start the GUI, e.g., to examine tracking problems.)
 
 The runCtrax.py script and some files it needs can be installed in a directory of your choice using
+
 ```
 svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/run-ctrax
 ```
-
 The run-ctrax directory contains "template images" that are needed by both yanglab-ctrax and our analysis scripts.  The best way to let the code know the path to the template images is by creating the environment variable
+
 ```
 YL_TMPLT_PATH
 ```
@@ -53,10 +54,10 @@ and setting its value to the path of your run-ctrax directory (e.g., "C:/SSD/tra
     * Our analysis scripts depend only "mildly" on the version of the Matlab Toolboxes; both versions 0.2.11 and 0.2.16 work.
   * After you unzipped the Ctrax-allmatlab zip file, execute the following commands:
 
-    ```
-    cd Ctrax-allmatlab-X.Y.Z
-    svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/Ctrax-allmatlab/yanglab
-    ```
+    ```Shell
+cd Ctrax-allmatlab-X.Y.Z
+svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/Ctrax-allmatlab/yanglab
+```
 
 ## Installing the goodies
 
