@@ -53,7 +53,7 @@ The parameters for our extensions with default values are:
 use_shadow_detector = False
 shadow_detector_minarea = 50
 recalc_bg_minutes = 60         # 0: do not recalculate
-percentile_for_bg = 0          # 0: median
+percentile_for_bg = 0          # 0: median; >50: darker, <50: lighter
 ```
 We change the parameters for our extensions via editing the settings file. (In fact, the parameters for our extensions can currently not be changed in the GUI.)  A sample settings file (settings.ann) is in the [run-ctrax](../tree/master/run-ctrax) directory.  Here the first few lines of the file:
 ```
