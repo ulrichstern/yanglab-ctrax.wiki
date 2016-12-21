@@ -1,5 +1,7 @@
 # Installation
 
+:exclamation: **Update 12/21/2016**: The move of this project from Google Code to GitHub broke some of the instructions on this page.  I am in the process of fixing them.  The underlying problem is that I had used [`svn:externals`](http://svnbook.red-bean.com/en/1.7/svn.advanced.externals.html) on Google Code and [GitHub does not support it](https://help.github.com/articles/subversion-properties-supported-by-github/). 
+
 ## Building yanglab-ctrax ##
 
 _yanglab-ctrax_ refers to "Ctrax that includes the Yang Lab extensions" here.  There is no installer at this point, and the installation requires building Ctrax from source.
