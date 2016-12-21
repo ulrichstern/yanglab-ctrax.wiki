@@ -1,6 +1,6 @@
 # Installation
 
-:exclamation: **Update 12/21/2016**: The move of this project from Google Code to GitHub broke some of the instructions on this page.  I am in the process of fixing them.  The underlying problem is that I had used [`svn:externals`](http://svnbook.red-bean.com/en/1.7/svn.advanced.externals.html) on Google Code and [GitHub does not support it](https://help.github.com/articles/subversion-properties-supported-by-github/). 
+:exclamation: **Update 12/21/2016**: I just fixed the "Installing our (MATLAB) analysis scripts" instructions below, which were no longer correct after this project moved from Google Code to GitHub.  The underlying problem was that I had used [`svn:externals`](http://svnbook.red-bean.com/en/1.7/svn.advanced.externals.html), which Google Code supported but [GitHub does not](https://help.github.com/articles/subversion-properties-supported-by-github/). 
 
 ## Building yanglab-ctrax ##
 
@@ -59,6 +59,8 @@ and setting its value to the path of your run-ctrax directory (e.g., "C:/SSD/tra
     ```Shell
 cd Ctrax-allmatlab-X.Y.Z
 svn co https://github.com/ulrichstern/yanglab-ctrax/trunk/Ctrax-allmatlab/yanglab
+svn export https://github.com/ulrichstern/yanglab-ctrax/trunk/ctrax-0.3.1/Ctrax/match_template.py yanglab
+svn export https://github.com/ulrichstern/yanglab-ctrax/trunk/ctrax-0.3.1/Ctrax/util.py yanglab
 ```
 
 ## Installing the goodies
